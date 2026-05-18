@@ -1,0 +1,18 @@
+{
+  "name": "event-booking-api",
+  "version": "1.0.0",
+  "description": "RESTful Event Booking API with OpenAPI, Swagger UI, and validation",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["express", "rest", "events", "openapi"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "joi": "^17.13.3",
+    "swagger-ui-express": "^5.0.1",
+    "yamljs": "^0.3.0"
+  }
+}
